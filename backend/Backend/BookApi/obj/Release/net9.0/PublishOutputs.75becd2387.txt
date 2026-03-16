@@ -1,0 +1,9 @@
+C:\Users\nusra\OneDrive\Desktop\book-management-app\backend\Backend\BookApi\publish\BookApi.exe
+C:\Users\nusra\OneDrive\Desktop\book-management-app\backend\Backend\BookApi\publish\appsettings.Development.json
+C:\Users\nusra\OneDrive\Desktop\book-management-app\backend\Backend\BookApi\publish\appsettings.json
+C:\Users\nusra\OneDrive\Desktop\book-management-app\backend\Backend\BookApi\publish\BookApi.dll
+C:\Users\nusra\OneDrive\Desktop\book-management-app\backend\Backend\BookApi\publish\BookApi.deps.json
+C:\Users\nusra\OneDrive\Desktop\book-management-app\backend\Backend\BookApi\publish\BookApi.runtimeconfig.json
+C:\Users\nusra\OneDrive\Desktop\book-management-app\backend\Backend\BookApi\publish\BookApi.pdb
+C:\Users\nusra\OneDrive\Desktop\book-management-app\backend\Backend\BookApi\publish\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\nusra\OneDrive\Desktop\book-management-app\backend\Backend\BookApi\publish\Microsoft.OpenApi.dll

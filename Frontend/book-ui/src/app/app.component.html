@@ -1,0 +1,53 @@
+<div class="container">
+
+<h1>Book Management System</h1>
+
+<form (ngSubmit)="onSubmit()">
+
+<input type="text" name="title" [(ngModel)]="book.title" placeholder="Title" required>
+
+<input type="text" name="author" [(ngModel)]="book.author" placeholder="Author" required>
+
+<input type="text" name="isbn" [(ngModel)]="book.isbn" placeholder="ISBN" required>
+
+<input type="date" name="publicationDate" [(ngModel)]="book.publicationDate" required>
+
+<button type="submit" class="btn-add">Add Book</button>
+
+<button type="button" (click)="resetForm()" *ngIf="isEditMode">
+Cancel
+</button>
+
+</form>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Author</th>
+<th>ISBN</th>
+<th>Date</th>
+<th>Actions</th>
+</tr>
+
+<tr *ngFor="let book of books">
+
+<td>{{book.id}}</td>
+<td>{{book.title}}</td>
+<td>{{book.author}}</td>
+<td>{{book.isbn}}</td>
+<td>{{book.publicationDate}}</td>
+
+<td>
+
+<button class="btn-edit" (click)="editBook(book)">Edit</button>
+
+<button class="btn-delete" (click)="deleteBook(book.id)">Delete</button>
+</td>
+
+</tr>
+
+</table>
+
+</div>
